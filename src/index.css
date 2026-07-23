@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --color-forest: #10271F;
+  --color-limestone: #F3EFE4;
+  --color-moss: #667760;
+  --color-clay: #A84431;
+  --color-charcoal: #1B201D;
+  --color-mist: #D5DDD4;
+
+  --font-newsreader: 'Newsreader', serif;
+  --font-onest: 'Onest', sans-serif;
+}
+
+@layer utilities {
+  .clip-diagonal {
+    clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+  }
+  .clip-diagonal-large {
+    clip-path: polygon(0 0, calc(100% - 32px) 0, 100% 32px, 100% 100%, 0 100%);
+  }
+  .clip-diagonal-bottom {
+    clip-path: polygon(0 0, 100% 0, 100% calc(100% - 32px), calc(100% - 32px) 100%, 0 100%);
+  }
+}
